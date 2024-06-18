@@ -1,0 +1,4 @@
+desk,open_minutes,requested_minutes,staffed_minutes,under_minutes,short_minutes,extra_minutes,peak_shortage
+counter,75,75,90,0,0,15,0
+entrance,120,180,140,40,40,0,1
+kiosk,20,40,0,20,40,0,2
